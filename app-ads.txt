@@ -1,5 +1,3 @@
-google.com, pub-2008452084194051, DIRECT, f08c47fec0942fa0
-
 # Unity Ads
 smartadserver.com, 4525, RESELLER, 060d053dcf45cbf3
 smartadserver.com, 4610, RESELLER, 060d053dcf45cbf3
